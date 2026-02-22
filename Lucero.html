@@ -1,1 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Lucero</title>
 
+<style>
+    * {
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #1d2671, #c33764);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 420px;
+        background: rgba(255,255,255,0.12);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 25px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+        font-weight: 600;
+    }
+
+    p {
+        text-align: center;
+        line-height: 1.6;
+        font-size: 15px;
+        opacity: 0.95;
+    }
+
+    .heart {
+        font-size: 40px;
+        text-align: center;
+        margin: 15px 0;
+        animation: pulse 1.5s infinite;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 15px;
+        padding: 12px;
+        border-radius: 30px;
+        border: none;
+        background: #fff;
+        color: #c33764;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        background: #ffe4ec;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .footer {
+        text-align: center;
+        font-size: 12px;
+        opacity: 0.7;
+        margin-top: 20px;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.15); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Lucero ✨</h1>
+
+    <div class="heart">🤍</div>
+
+    <p>
+        Hice esto con calma y con cariño.<br>
+        No para presionar, no para discutir.<br>
+        Solo para que sepas algo importante.
+    </p>
+
+    <button onclick="mostrarMensaje()">Toca aquí</button>
+
+    <p id="mensaje" class="hidden">
+        A veces las cosas no salen como uno espera.<br><br>
+        Pero cuando algo importa de verdad,<br>
+        uno aprende, reflexiona y mejora.<br><br>
+        No quiero tensión entre nosotros.<br>
+        Quiero tranquilidad, respeto y sonrisas.
+    </p>
+
+    <button id="btn2" class="hidden" onclick="mostrarFinal()">Una cosa más…</button>
+
+    <p id="final" class="hidden">
+        Si hoy estás molesta, lo entiendo.<br>
+        Si necesitas espacio, lo respeto.<br><br>
+        Solo quería que supieras que aquí hay alguien<br>
+        que valora lo que siente y lo que comparte contigo 🤍
+    </p>
+
+    <div class="footer">
+        Hecho con paciencia por Gustavo, te quiero Lu 🖥️
+    </div>
+</div>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("mensaje").classList.remove("hidden");
+    document.getElementById("btn2").classList.remove("hidden");
+}
+
+function mostrarFinal() {
+    document.getElementById("final").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
